@@ -17,7 +17,7 @@ def delete_student():
         print("Deleted successfully!")
     else:
         print("Student not found")
-while "True":
+while True:
     print("\n1. Add Student")
     print("2. View Students")
     print("3. Delete Student")
